@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Hi%2C+I'm+Rohit+Bedse;I+turn+data+into+systems+that+can+think.;AI+%2F+ML+Engineer+%C2%B7+Data+Scientist;Building+with+LLMs%2C+RAG+%26+Agents&font=Fira+Code&center=true&width=600&height=50&duration=3000&pause=1000&color=58A6FF&vCenter=true&size=22" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Hi%2C+I'm+Rohit+Bedse;I+turn+data+into+systems+that+can+think.;AI+Engineer+%C2%B7+Generative+AI+Engineer;Building+with+LLMs%2C+RAG+%26+Agents&font=Fira+Code&center=true&width=600&height=50&duration=3000&pause=1000&color=58A6FF&vCenter=true&size=22" alt="Typing SVG" />
 
 <p>
   <a href="https://rohitbedse.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
@@ -15,12 +15,14 @@
 
 ## About Me
 
-I'm a Computer Science engineer who moved from data analysis into building intelligent systems. My focus is on the layer between "the model works in a notebook" and "the model works in production" — retrieval, evaluation, orchestration, and everything that makes an AI feature reliable rather than a demo.
+I'm a Computer Science graduate (B.Tech, 2026) focused on AI/ML and Generative AI. My interest is the layer between "the model works in a notebook" and "the model works in production": retrieval, evaluation, orchestration, and everything that makes an AI feature reliable rather than a demo.
 
-- 🔭 Currently building **RAG pipelines**, **multi-agent systems**, and **AI-powered products**
-- 🌱 Currently deepening **LLM internals**, **agent orchestration (LangGraph)**, and **MLOps**
+- 💼 Recently a **Data Science Intern at VigyanShaala International** (Aug – Nov 2026): scraping workflows, data quality checks, and data schemas for an education and career AI platform
+- 🔭 Building **RAG pipelines** and **multi-agent systems**
+- 🌱 Currently deepening **LLM evaluation & observability**, **agent memory, MCP & A2A**, and **deployment (Docker, CI/CD, Kubernetes)**
 - 💬 Ask me about **NLP, RAG, LangChain/LangGraph, or ML pipelines**
-- 📍 Based in **India** — open to roles in **Pune · Bangalore · Mumbai**
+- 🎯 Looking for **AI Engineer / Generative AI Engineer** roles
+- 📍 Based in **Pune, India** — open to roles in **Pune · Bangalore · Mumbai**
 - ⚡ Fun fact: I don't trust "it works" until I've measured *why*
 
 <br>
@@ -33,22 +35,22 @@ I'm a Computer Science engineer who moved from data analysis into building intel
 
 **Languages & Data**
 
-<img src="https://skillicons.dev/icons?i=python,postgres,redis" />
+<img src="https://skillicons.dev/icons?i=python,postgres" />
 
 **Machine Learning**
 
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/XGBoost-006ACC?style=flat-square"/> <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/XGBoost-006ACC?style=flat-square"/> <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=flat-square"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square"/> <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square"/> <img src="https://img.shields.io/badge/DVC-945DD6?style=flat-square"/>
 
 </td>
 <td valign="top" width="50%">
 
 **GenAI & LLMs**
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/> <img src="https://img.shields.io/badge/RAG-4B8BBE?style=flat-square"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square"/> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square"/> <img src="https://img.shields.io/badge/RAG-4B8BBE?style=flat-square"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/> <img src="https://img.shields.io/badge/ChromaDB-5A4FCF?style=flat-square"/> <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/> <img src="https://img.shields.io/badge/Ragas-8A2BE2?style=flat-square"/> <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square"/>
 
 **Backend & Infra**
 
-<img src="https://skillicons.dev/icons?i=fastapi,flask,docker,git" />
+<img src="https://skillicons.dev/icons?i=fastapi,flask,docker,aws,git" />
 
 </td>
 </tr>
@@ -60,9 +62,9 @@ I'm a Computer Science engineer who moved from data analysis into building intel
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🎬 **[YouTube Comment Sentiment](https://github.com/rohitbedse/yt-comment-sentiment-analysis)** | End-to-end NLP pipeline classifying 36K+ comments as positive/neutral/negative, with class balancing and experiment tracking | `Python` `NLP` `LightGBM` `MLflow` `Flask` |
-| 🤖 **[Multi-Agent Research System](https://github.com/rohitbedse/Multi-agent-research-system-main)** | A supervisor agent routes questions to specialized sub-agents (researcher, analyst) and synthesizes their output into one answer | `LangGraph` `Agents` `Tool Use` |
-| 📄 **[Local RAG with Ollama](https://github.com/rohitbedse/Local-RAG-using-Ollama)** | A fully local retrieval-augmented generation pipeline — no external API calls, answers grounded in your own documents | `Ollama` `RAG` `Embeddings` |
+| 📄 **[Retrieva](https://github.com/rohitbedse/Retrieva-Local-Document-Retrieval-RAG-Based-QA-System)** | Fully local PDF question answering. Reranking raised Hit@1 from 63% to 81% and MRR from 0.72 to 0.85 on a 27-question gold set | `LangChain` `ChromaDB` `Ollama` `Cross-Encoder` `Ragas` |
+| 🤖 **[Multi-Agent Research System](https://github.com/rohitbedse/Multi-agent-research-system-main)** | Search, Reader, Writer and Critic agents produce research reports, with quality scoring and up to 2 refinement retries | `LangGraph` `LangChain` `Tavily` `Streamlit` |
+| 🎬 **[YouTube Comment Sentiment](https://github.com/rohitbedse/yt-comment-sentiment-analysis)** | 3-class NLP pipeline on 36K+ comments (83% accuracy, 0.83 weighted F1), served through a Flask API to a Chrome extension | `LightGBM` `MLflow` `DVC` `Flask` `AWS` |
 | 💬 **[SSVPS Chatbot](https://github.com/rohitbedse/SSVPS_Chatbot)** | A conversational assistant built to answer domain-specific questions accurately instead of hallucinating | `LLMs` `Prompt Engineering` |
 
 <br>
